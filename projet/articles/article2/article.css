@@ -1,0 +1,430 @@
+
+@font-face {
+    font-family: "montserrat";
+    src: url(font/MontserratAlternates-Regular.otf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: "coolvetica";
+    src: url(font/coolvetica\ condensed\ rg.otf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: "roboto";
+    src: url(font/Roboto-Light.ttf);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "roboto";
+    src: url(font/Roboto-Medium.ttf);
+    font-weight: 600;
+}
+@font-face {
+    font-family: "roboto";
+    src: url(font/Roboto-Regular.ttf);
+    font-weight: 500;
+}
+
+body{
+    margin: 0;
+    font-family: "roboto";
+    font-weight: 400;
+    background-color: white;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+nav li{
+    display: inline-block;
+    margin-right: 30px;
+}
+
+nav{
+    margin-left: auto;
+}
+
+header img{
+    transform: translateY(15px);
+    margin-right: 10px;
+}
+
+.top{
+    display: flex;
+    align-items: center;
+    padding: 0 100px;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.logo{
+    color: #2b2f38;
+    padding-bottom: 10px;
+}
+
+.logo img, .logo p{
+    display: inline-block;
+}
+
+nav a{
+    color: #111213;
+    text-decoration: none;
+    font-family: "roboto";
+    font-weight: 400;
+    font-size: 0.9em;
+}
+
+nav a:hover{
+    color: #fc5f5f;
+    transition: 0.3s;
+}
+
+
+/*page*/
+
+.page{
+    background: #f9f9f9;
+    padding: 100px;
+}
+
+.content{
+    background: white;
+}
+
+
+.apercu, .content-description{
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+}
+
+.apercu{
+    margin-right: 30px;
+}
+
+.apercu img{
+    width: 100%;
+}
+
+.content-description a{
+    color: #2b2f38;
+    font-size: 0.9em;
+}
+
+.content-description h1{
+    font-weight: 500;
+    color: #080808;
+}
+
+h2{
+    color: #2b2f38;
+}
+
+h2 span{
+    color: #a0a2a7;
+    text-decoration: line-through 2px;
+    margin-right: 10px;
+    
+}
+
+.article-description{
+    font-size: 0.9em;
+    color: #34363a;
+}
+
+.ajouter-aupanier{
+    height: 30px;
+    margin-bottom: 30px;
+}
+
+.number{
+    width: 50px;
+    text-align: center;
+    color: #5d6167;
+    border: 1px solid #5d6167;
+    height: 110%;
+    margin-right: 10px;
+}
+
+.ajouter-aupanier a{
+    background-color: #fc5f5f;
+    padding: 15px 30px;
+    border-radius: 50px;
+    color: white;
+    border: 0px;
+    font-size: 0.8em;
+    font-weight: 700;
+}
+
+.ajouter-aupanier a:hover{
+    background: #75c32c;
+    transition: 0.3s;
+}
+
+
+.categorie{
+    border-top: 1px solid #e6e6e6;
+    padding-top: 10px;
+    font-size: 0.9em;
+    color: #34363a;
+}
+
+.categorie span{
+    color: #5d6167;
+    margin-right: 5px;
+}
+
+
+
+.categorie a:hover{
+    color: #75c32c;
+    transition: 00.3s;
+}
+
+.content-bottom{
+    padding: 50px 80px;
+}
+
+.avis1, .avis2{
+    display: inline-block;
+    font-weight: 600;
+    padding-top: 10px;
+    margin-bottom: 30px;
+}
+
+.avis1{
+    border-top: 4px solid #111213;
+    margin-right: 5px;
+}
+
+.avis1 a, .avis2 a{
+    color: #34363a;
+}
+
+.description-bottom{
+    border-top: 1px solid #e6e6e6;
+}
+
+.description-bottom .text{
+    font-size: 0.9em;
+    color: #34363a;
+    margin-bottom: 30px;
+}
+
+.similar-product h1{
+    color: #111213;
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*card*/
+
+
+.card-tendance{
+    width: 22%;
+    height: 350px;
+    background-color: #efeef4;
+    border-radius: 30px;
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.description-tendance{
+    padding-top: 10px;
+    background-color: #f9f9f9;
+    padding-left: 5px;
+    border-radius: 0 0 30px 30px;
+    height: 48%;
+}
+
+.card-tendance img{
+    width: 100%
+}
+
+.card-tendance p, .card-tendance h3, .card-tendance h4{
+    margin: 0;
+    margin-bottom: 5px;
+}
+
+.star{
+    width: 70px;
+    height: 12px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 5px;
+}
+
+.card-tendance p{
+    color: #5d6167;
+    font-size: 0.8em;
+}
+
+.card-tendance h3{
+    font-weight: 700;
+    font-size: 0.9em;
+    color: #2b2f38;
+}
+
+.card-tendance h4{
+    font-size: 0.9em;
+    color: #5d6167;
+}
+
+/*footer*/
+
+
+
+footer{
+    padding: 100px 80px;
+    background: white;
+}
+
+footer{
+    border-top: 1px solid #e6e6e6;
+}
+
+.addresse, .ajour, .quick, .important{
+    display: inline-block;
+    width: 24%;
+    vertical-align: top;
+}
+
+.addresse h1{
+    margin-bottom: 30px;
+}
+
+footer h1{
+    font-size: 1.2em;
+    color: #111213;
+    font-weight: 500;
+}
+
+footer h2{
+    font-size: 0.9em;
+    color: #4e5768;
+    font-weight: 600;
+}
+
+footer p{
+    font-size: 00.9em;
+    color: #5d6167;
+}
+
+
+.ajour{
+    text-align: center;
+}
+
+.ajour .cadre{
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 20px;
+    border: 1px solid #2b2f38;
+}
+
+.ajour h1{ 
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #4e5768;
+    margin-bottom: 30px;
+}
+
+
+.reseaux-sociaux{
+    height: 35px;
+    width: 220px;
+    margin: auto;
+}
+
+.facebook, .instagram, .twitter, .linkedin{
+    height: 100%;
+    width: 35px;
+    display: inline-block;
+    vertical-align: top;
+    background: #4e5768;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.facebook img{
+    height: 70%;
+    transform: translateY(5px) translateX(1px);
+}
+
+.twitter img{
+    height: 65%;
+    transform: translateY(6px);
+}
+
+.instagram img{
+    height: 75%;
+    padding-top: 4px;
+    padding-left: 1px;
+}
+
+.linkedin img{
+    height: 65%;
+    padding-top: 4px;
+    padding-left: 1px;
+}
+
+.facebook:hover, .instagram:hover, .twitter:hover, .linkedin:hover{
+    background: #75c32c;
+    transition: 0.3s;
+}
+
+ul{
+    padding: 0;
+    margin: 0;
+}
+
+li{
+    list-style-type: none;
+    margin: 0 0 10px;
+}
+
+.quick, .important{
+    width: 15%;
+    padding-left: 50px;
+    margin-right: 40px;
+}
+
+.quick h1, .important h1{
+    margin-bottom: 30px;
+}
+
+.quick li, .important li{
+    color: #2b2f38;
+    font-size: 00.9em;
+}
+
+.quick li:hover, .important:hover{
+    color: #75c32c;
+    transition: 0.3s;
+}
+
+.footer-top{
+    margin-bottom: 100px;
+}
+
+.copyright{
+    display: flex;
+}
+
+footer .right{
+    margin-left: auto;
+}

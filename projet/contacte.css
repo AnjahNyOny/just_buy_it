@@ -1,0 +1,172 @@
+body{
+    margin: 0;
+    font-family: "roboto";
+    font-weight: 400;
+    background-color:rgb(231, 218, 218);
+}
+
+/*En tete*/
+header{
+    height: 550px;
+    background: url(img/background.jpeg);
+    background-size: cover;
+    background-position: bottom;
+    border-radius: 0 0 70px 70px;
+    padding-left: 100px; 
+    padding-top: 15px; 
+    position: relative;
+    margin-bottom: 50px;
+    
+}
+
+.ombre{
+    height: 270px;
+    background: linear-gradient(to top, rgba(1,1,1,0), rgba(1,1,1,0.6));
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.top{
+    display: flex;
+    align-items: center;
+    padding-right: 100px;
+}
+
+nav li{
+    display: inline-block;
+    transform: translateY(15px);
+    margin-right: 30px;
+
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(245, 4, 4);
+    font-size: 2em;
+    
+
+}
+
+nav{
+    margin-left: auto;
+}
+
+.logo{
+    color: rgb(213, 203, 203);
+}
+
+header img{
+    transform: translateY(15px);
+}
+
+.slogan{
+    font-size: 60px;
+    margin-top: 250px;
+    color: white;
+}
+
+/*section*/
+section{
+    border: 1px solid black;
+}
+
+#regoupe{
+    
+    margin-left: 0;    
+}
+
+.cont{
+    border: 1px solid blue;
+    padding: 10px;
+    width: 650px;
+    color: rgb(48, 45, 45);
+}
+
+h2{
+    margin: 0;
+}
+
+h3{
+    margin: 0;
+}
+
+.rens{
+    width: 150px;
+    display: inline-block;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.h2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+form input{
+    width: 500px;
+}
+
+form textarea{
+    width: 500px;
+    height: 70px;
+}
+
+.submit{
+    border-radius: 20px; 
+    padding: 10px;
+    background-color: rgb(250, 80, 50);
+    color: white;
+    width: 150px;
+    border-color: rgb(233, 94, 66);
+}
+
+.hum{
+    padding: 10px;
+    font-size: 30px;
+}
+
+.impo, ul{
+    color: gray;
+}
+
+.dern{
+    color: black;
+}
+
+.dern1{
+    background-color: black;
+    color: white;
+    width: 400px;
+    height: 400px;
+    padding: 30px;
+    margin-bottom: 10px;
+}
+#para{
+    font-size: 150%;
+}
+
+p:first-child{
+    color: orangered;
+}
+
+.reset{
+    background-color: aqua;
+    padding: 5px;
+    width: 300px;
+    margin-top: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(205, 9, 74);
+}
+
+footer{
+    border: 1px solid black;
+}
+
+#regroupe , .dern{
+    display: inline-block;
+}

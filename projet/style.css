@@ -1,0 +1,726 @@
+@font-face {
+    font-family: "alex";
+    src: url(font/AlexBrush-Regular.ttf);
+}
+@font-face {
+    font-family: "montserrat";
+    src: url(font/MontserratAlternates-Regular.otf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: "coolvetica";
+    src: url(font/coolvetica\ condensed\ rg.otf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: "roboto";
+    src: url(font/Roboto-Light.ttf);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "roboto";
+    src: url(font/Roboto-Medium.ttf);
+    font-weight: 600;
+}
+@font-face {
+    font-family: "roboto";
+    src: url(font/Roboto-Regular.ttf);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Alex";
+    src: url(font/AlexBrush-Regular.ttf);
+}
+
+@font-face {
+    font-family: "colless";
+    src: url(font/Cooless.ttf);
+}
+
+
+@font-face {
+    font-family: "florilane";
+    src: url(font/Florilane\ Cardillac.ttf);
+}
+
+
+@font-face {
+    font-family: "cool";
+    src: url(font/I\ am\ Cool.ttf);
+}
+
+body{
+    margin: 0;
+    font-family: "roboto";
+    font-weight: 400;
+    background-color: #f9f9f9;
+}
+
+a{
+    
+    text-decoration: none;
+}
+
+/*header*/
+
+header{
+    height: 630px;
+    background: url(img/background.jpeg);
+    background-size: cover;
+    background-position: bottom;
+    border-radius: 0 0 70px 70px;
+    padding-left: 100px;  
+    position: relative;
+    box-shadow: 0 200px 200px black inset;
+}
+
+
+
+nav li{
+    display: inline-block;
+    margin-right: 30px;
+}
+
+nav{
+    margin-left: auto;
+    padding-top: 45px;
+}
+
+header img{
+    transform: translateY(15px);
+    margin-right: 10px;
+}
+
+.top{
+    display: flex;
+    align-items: center;
+    padding-right: 100px;
+}
+
+.logo{
+    color: #efeef4;
+}
+
+.logo a{
+    color: #e2e0e9;
+    text-decoration: none;
+    font-family: "roboto";
+    font-weight: 400;
+    font-size: 1.2em;
+}
+
+nav a{
+    color: #e2e0e9;
+    text-decoration: none;
+    font-family: "roboto";
+    font-weight: 400;
+    font-size: 0.9em;
+}
+
+nav a:hover{
+    color: #fc5f5f;
+    transition: 0.3s;
+}
+
+.slogan{
+    width: 600px;
+    padding-top: 80px;
+}
+
+
+.slogan p{
+    font-size: 1.1em;
+    color: #efeef4;
+    font-family: "montserrat";
+}
+
+.slogan h1{
+    font-size: 3.5em;
+    font-weight: 600;
+    color: #efeef4;
+}
+
+.acheter{
+    background-color: #fc5f5f;
+    padding: 15px 30px;
+    border-radius: 50px;
+    color: white;
+    border: 0px;
+    font-size: 0.8em;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.acheter:hover{
+    background-color: #75c32c;
+    transition: 0.3s;
+}
+
+
+/*page*/
+
+.page{
+    padding: 10px 80px;
+}
+.top-page{
+    padding-top: 50px;
+}
+
+.maillot, .chaussure, .rembourse{
+    display: inline-block;
+    width: 32%;
+    margin-left: 7px;
+    vertical-align: top;
+}
+
+.icone, .texte{
+    display: inline-block;
+}
+
+.texte{
+    margin-left: 20px;
+}
+
+.top-page p{
+    font-size: 0.9em;
+    color: #5d6167;
+}
+
+
+
+
+
+
+/*cards*/
+
+
+
+.cards{
+    display: flex;
+    padding-top: 100px;
+}
+
+.card{
+    width: 30%;
+    height: 650px;
+    margin-right: 40px;
+    background-color: #efeef4;
+    border-radius: 30px;
+}
+
+.card img{
+    width: 100%;
+}
+
+#chaussure img{
+    width: 80%;
+    padding-left: 10%;
+    margin-bottom: 65px;
+}
+
+#ballon img{
+    width: 60%;
+    padding-left: 20%;
+    padding-top: 100px;
+    margin-bottom: 130px;
+}
+
+.description{
+    padding-left: 30px;
+}
+
+.description p{
+    font-size: 0.8em;
+    color: #5d6167;
+    font-family: "montserrat";
+}
+
+.description h3{
+    color: #2b2f38;
+}
+
+.description a{
+    font-size: 0.8em;
+    color: #fc5f5f;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.description a:hover{
+    color: #2b2f38;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transition: 0.3s;
+    box-shadow: 0px 20px 100px  #e2e0e9;
+}
+
+.tendance{
+    padding-top: 200px;
+}
+
+.header-tendance{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.header-tendance h1{
+    color: #2b2f38;
+}
+
+.header-tendance p{
+    color: #5d6167;
+    font-size: 0.9em;
+}
+
+.card-tendance1{
+    margin-bottom: 50px;
+}
+
+.card-tendance{
+    width: 22%;
+    height: 350px;
+    background-color: #efeef4;
+    border-radius: 30px;
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.description-tendance{
+    padding-top: 10px;
+    background-color: #f9f9f9;
+    padding-left: 5px;
+    border-radius: 0 0 30px 30px;
+    height: 48%;
+}
+
+.card-tendance img{
+    width: 80%;
+    padding: 30px;
+}
+
+.card-tendance p, .card-tendance h3, .card-tendance h4{
+    margin: 0;
+    margin-bottom: 5px;
+}
+
+.star{
+    width: 70px;
+    height: 12px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 5px;
+}
+
+.star img{
+    padding: 0;
+}
+
+.card-tendance p{
+    color: #5d6167;
+    font-size: 0.8em;
+}
+
+.card-tendance h3{
+    font-weight: 700;
+    font-size: 0.9em;
+    color: #2b2f38;
+}
+
+.card-tendance h4{
+    font-size: 0.9em;
+    color: #5d6167;
+}
+
+.floque{
+    display: flex;
+    flex-wrap: nowrap;
+    padding-top: 200px;
+}
+
+.call-us{
+    width: 30%;
+    padding-right: 0px;
+    padding-top: 10px;
+}
+
+.call-us p{
+    margin: 0;
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #2b2f38;
+    margin-bottom: 30px;
+}
+
+.appeller-nous{
+    height: 15px;
+    padding-bottom: 5px;
+}
+
+
+.appeller-nous img{
+    height: 100%;
+    transform: scale(2);
+}
+
+.appeller-nous a{
+    font-size: 0.8em;
+    color: #fc5f5f;
+    font-weight: 700;
+    margin-right: 5px;
+}
+
+.partenariat{
+    width: 65%;
+    color: #5d6167;
+    font-size: 0.9em;    
+}
+
+
+.temoignage-main{
+    display: flex;
+    padding-top: 200px;
+}
+
+.temoignage-gauche, .temoignage-droit{
+    width: 45%;
+}
+
+.temoignage-gauche{
+    margin-right: 50px;
+}
+
+.temoignage{
+    display: flex;
+}
+
+.temoignage-card, .temoignage-content{
+    width: 50%;
+}
+
+/*temoignage-header*/
+.temoignage-header{
+    margin-bottom: 50px;
+}
+
+.temoignage-header h1{
+    font-family: "roboto";
+    font-size: 2.5em;
+    color: #2b2f38;
+}
+
+.temoignage-header p{
+    font-size: 0.9em;
+    color: #5d6167;
+}
+
+
+/*temoignage*/
+
+.temoignage-card{
+    margin-right: 40px;
+    border-radius: 20px 20px 20px 0;
+    height: 300px;
+    
+    
+}
+
+#user1{
+    background: url(img/user1-free-img-240x300.jpg);
+    background-size: cover;
+}
+
+#user2{
+    background: url(img/user3-free-img-1-240x300.jpg);
+    background-size: cover;
+}
+
+#user3{
+    background: url(img/testimonial-2-240x300_002.jpg);
+    background-size: cover;
+}
+
+
+.temoignage-content{
+    padding-top: 40px;
+}
+
+.temoignage-content p{
+    font-size: 0.9em;
+    color: #5d6167;
+}
+
+.temoignage-content h4{
+    color: #2b2f38;
+}
+
+.temoignage-content h5{
+    color: #5d6167;
+    font-weight: 400;
+}
+
+.temoignage{
+    margin-bottom: 200px;
+}
+
+
+
+/*promotionn*/
+.promotion{
+    margin-bottom: 100px;
+}
+
+.promotion-content{
+    width: 70%;
+    text-align: center;
+    margin: auto;
+}
+
+.promotion h1{
+    font-size: 2.5em;
+    color: #2b2f38;
+}
+
+.promotion p{
+    font-size: 0.9em;
+    color: #5d6167;
+    margin-bottom: 70px;
+}
+
+.visit-store{
+    background-color: #fc5f5f;
+    padding: 15px 30px;
+    border-radius: 50px;
+    color: #f9f9f9;
+    border: 0px;
+    font-size: 0.8em;
+    font-weight: 700;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.visit-store:hover{
+    background: #75c32c;
+    transition: 0.3s;
+}
+
+.promotion-img img{
+    margin-top: 50px;
+    display: inline-block;
+    margin-right: 50px;
+}
+
+/*footer*/
+
+
+
+footer{
+    padding: 100px 80px;
+    background: white;
+}
+
+footer{
+    border-top: 1px solid #e6e6e6;
+}
+
+.addresse, .ajour, .quick, .important{
+    display: inline-block;
+    width: 24%;
+    vertical-align: top;
+}
+
+.addresse h1{
+    margin-bottom: 30px;
+}
+
+footer h1{
+    font-size: 1.2em;
+    color: #111213;
+    font-weight: 500;
+}
+
+footer h2{
+    font-size: 0.9em;
+    color: #4e5768;
+    font-weight: 600;
+}
+
+footer p{
+    font-size: 00.9em;
+    color: #5d6167;
+}
+
+
+.ajour{
+    text-align: center;
+}
+
+.ajour .cadre{
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 20px;
+    border: 1px solid #2b2f38;
+}
+
+.ajour h1{ 
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #4e5768;
+    margin-bottom: 30px;
+}
+
+
+.reseaux-sociaux{
+    height: 35px;
+    width: 220px;
+    margin: auto;
+}
+
+.facebook, .instagram, .twitter, .linkedin{
+    height: 100%;
+    width: 35px;
+    display: inline-block;
+    vertical-align: top;
+    background: #4e5768;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.facebook img{
+    height: 70%;
+    transform: translateY(5px) translateX(1px);
+}
+
+.twitter img{
+    height: 65%;
+    transform: translateY(6px);
+}
+
+.instagram img{
+    height: 75%;
+    padding-top: 4px;
+    padding-left: 1px;
+}
+
+.linkedin img{
+    height: 65%;
+    padding-top: 4px;
+    padding-left: 1px;
+}
+
+.facebook:hover, .instagram:hover, .twitter:hover, .linkedin:hover{
+    background: #75c32c;
+    transition: 0.3s;
+}
+
+ul{
+    padding: 0;
+    margin: 0;
+}
+
+li{
+    list-style-type: none;
+    margin: 0 0 10px;
+}
+
+.quick, .important{
+    width: 15%;
+    padding-left: 50px;
+    margin-right: 40px;
+}
+
+.quick h1, .important h1{
+    margin-bottom: 30px;
+}
+
+.quick li, .important li{
+    color: #2b2f38;
+    font-size: 00.9em;
+}
+
+.quick li:hover, .important:hover{
+    color: #75c32c;
+    transition: 0.3s;
+}
+
+.footer-top{
+    margin-bottom: 100px;
+}
+
+.copyright{
+    display: flex;
+}
+
+footer .right{
+    margin-left: auto;
+}
+
+
+
+
+
+
+
+
+
+
+.phone{ 
+    height: 17px;
+    width: 17px;
+    background: url(img/callll.png);
+    background-size: cover
+}
+
+.phone:hover{
+    background: url(img/1257.png);
+    background-size: cover;
+    transition: 0.3s;
+}
+
+.appeller-nous p, .phone{
+    display: inline-block;
+    vertical-align: top;
+}
+
+.appeller-nous p{
+    color: #fc5f5f;
+    font-size: 1.2em;
+    font-weight: 700;
+}
+
+
+.appeller-nous{
+    width: 150px;
+    height: 30px;
+}
+
+.appeller-nous p:hover{
+    color: #2b2f38;
+    transition: 0.3s;
+}
+
+
+
+
+
+
+
+
+/* tablette */
+
+@media (max-width: 850px){
+    .top{
+       flex-direction: column;
+       justify-content: center;
+       padding: 0;
+    }
+    header{
+        padding: 0 100px;
+    }
+    nav{
+        margin: 0;
+    }
+}
